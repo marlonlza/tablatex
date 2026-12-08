@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es-GT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablatex, S.A.</title>
+<meta name="description" content="Tablatex, S.A. Más de 15 años en suministro e instalación de tablayeso, texturas y pintura para grandes proyectos en Guatemala.">
+<link rel="icon" href="assets/logo-tablatex.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <a class="marca" href="#inicio">
+    <img src="assets/logo-tablatex.png" alt="" width="68" height="68">
+    <span>Tablatex, S.A.</span>
+  </a>
+  <nav aria-label="Secciones">
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#trabajos">Trabajos<span class="ancho">&nbsp;y seguridad</span></a>
+    <a href="#contacto">Contáctanos</a>
+  </nav>
+</header>
+
+<main>
+  <!-- INICIO -->
+  <section class="vista inicio" id="v-inicio" aria-label="Inicio" tabindex="-1">
+    <div class="tela" id="tela" aria-hidden="true"></div>
+    <div class="lema">
+      <h1 data-e>Más de 15&nbsp;años</h1>
+      <p class="sub" data-e>de acabados a gran escala en Guatemala</p>
+      <p class="intro" data-e>La solución de los acabados finales: tablayeso, texturas y pintura.</p>
+      <div class="acciones" data-e>
+        <a class="boton" id="ir-coti" href="#contacto">Pedir cotización</a>
+        <a class="enlace" href="#trabajos">Ver trabajos</a>
+      </div>
+    </div>
+    <div class="escena" id="escena" data-n="0">
+      <i class="disco" aria-hidden="true"></i>
+      <i class="bloque" aria-hidden="true"></i>
+      <i class="pico" aria-hidden="true"></i>
+      <div class="foto" id="p-foto"><img src="assets/boulevard.jpg" alt="Boulevard 5, zona 5"></div>
+      <div class="mando">
+        <p id="p-titulo" aria-live="polite">Boulevard 5, zona 5</p>
+        <button type="button" id="p-antes" aria-label="Obra anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+        <button type="button" id="p-despues" aria-label="Obra siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <button type="button" class="mover" id="mover" hidden></button>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="vista" id="v-nosotros" aria-label="Nosotros" tabindex="-1">
+    <div class="hoja">
+      <div class="subs" role="tablist" aria-label="Nosotros">
+        <button role="tab" id="t-exp" aria-controls="p-exp" aria-selected="true">Experiencia</button>
+        <button role="tab" id="t-mv" aria-controls="p-mv">Misión y visión</button>
+        <button role="tab" id="t-metas" aria-controls="p-metas">Metas</button>
+        <button role="tab" id="t-esp" aria-controls="p-esp">Especialidades</button>
+        <button role="tab" id="t-rec" aria-controls="p-rec">Recursos</button>
+      </div>
+      <div class="paneles">
+        <div class="panel exp" role="tabpanel" id="p-exp" aria-labelledby="t-exp">
+          <div class="texto">
+            <h2>Más de 15 años detrás de cada obra</h2>
+            <p>Trabajamos con materiales de marcas reconocidas y personal altamente calificado para garantizar efectividad, rapidez y calidad.</p>
+            <dl class="cifras">
+              <div><dt>de acabados en siete de nuestras obras, aproximadamente</dt><dd>54,000 m²</dd></div>
+              <div><dt>empresas han trabajado con nosotros</dt><dd>18</dd></div>
+              <div><dt>torres de 20 niveles en AVIA</dt><dd>3</dd></div>
+              <div><dt>bodegas en Villa Nueva</dt><dd>20</dd></div>
+            </dl>
+          </div>
+          <img src="assets/equipo.jpg" alt="Cuadrilla de Tablatex reunida frente a un muro interior en obra">
+        </div>
+        <div class="panel mv" role="tabpanel" id="p-mv" aria-labelledby="t-mv" hidden>
+          <article><h2>Misión</h2><p>Brindar un servicio de excelencia en remodelaciones y acabados finales, que satisfaga los requerimientos de las inmobiliarias en Guatemala.</p></article>
+          <article><h2>Visión</h2><p>Ser la empresa de acabados que las inmobiliarias de Guatemala eligen para sus grandes proyectos.</p></article>
+        </div>
+        <div class="panel metas" role="tabpanel" id="p-metas" aria-labelledby="t-metas" hidden>
+          <h2>Garantizar el resultado final y superar la expectativa del cliente</h2>
+          <ul>
+            <li><i class="fig circulo"></i><h3>Calidad</h3><p>Entregar cada trabajo con los estándares de calidad que la obra requiere.</p></li>
+            <li><i class="fig cuadro"></i><h3>Seguridad</h3><p>Cumplir los requerimientos de prevención de riesgos durante todo el proceso de trabajo.</p></li>
+            <li><i class="fig triangulo"></i><h3>Puntualidad</h3><p>Terminar dentro de los plazos programados.</p></li>
+          </ul>
+        </div>
+        <div class="panel esp" role="tabpanel" id="p-esp" aria-labelledby="t-esp" hidden>
+          <article>
+            <img src="assets/americas-2.jpg" alt="Tabiques de tablayeso con juntas tratadas en N-Américas">
+            <h2>Tablayeso</h2>
+            <ul><li>Cielos falsos planos y reticulares</li><li>Tabiques para interior y exterior</li><li>Trabajos en Durock y DensGlass</li><li>Diseños especiales</li></ul>
+          </article>
+          <article>
+            <img src="assets/natu-2.jpg" alt="Muros interiores con textura terminada en Natu">
+            <h2>Textura</h2>
+            <ul><li>Revestimientos plásticos</li><li>Revestimientos cementicios</li><li>Aplicación en paredes y losas</li></ul>
+          </article>
+          <article>
+            <img src="assets/jalapa-2.jpg" alt="Vivienda pintada en Bosques de Jalapa">
+            <h2>Pintura</h2>
+            <ul><li>Pintura látex</li><li>Pintura de esmalte</li><li>Pintura epóxica</li><li>Impermeabilizantes en losa de concreto</li></ul>
+          </article>
+        </div>
+        <div class="panel rec" role="tabpanel" id="p-rec" aria-labelledby="t-rec" hidden>
+          <article><div class="par"><img src="assets/reserva-equipo.jpg" alt="Personal de Tablatex con la bandera de la empresa"></div><div><h3>Personal disponible</h3><p>Contamos con cuadrillas disponibles para su obra.</p></div></article>
+          <article><div class="par"><img src="assets/transporte-camion.jpg" alt="Camión de Tablatex"><img src="assets/transporte-tablayeso.jpg" alt="Camión cargado con planchas de tablayeso"></div><div><h3>Transporte</h3><p>Llevamos los productos y a nuestro personal hasta la obra.</p></div></article>
+          <article><div class="par"><img src="assets/lectura-planos.jpg" alt="Medición sobre un plano impreso"></div><div><h3>Cuantificación</h3><p>Con base en planos digitales o en físico.</p></div></article>
+          <article><div class="par"><img src="assets/materiales.jpg" alt="Cajas de compuesto para juntas almacenadas"></div><div><h3>Materiales</h3><p>De marcas reconocidas por el mercado.</p></div></article>
+          <article><div class="par"><img src="assets/muestras-1.jpg" alt="Muestras de textura aplicadas en un muro"></div><div><h3>Muestras en proyecto</h3><p>Aplicadas en el lugar de la obra.</p></div></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRABAJOS Y SEGURIDAD -->
+  <section class="vista" id="v-trabajos" aria-label="Trabajos y seguridad" tabindex="-1">
+    <div class="hoja">
+      <div class="subs" role="tablist" aria-label="Trabajos y seguridad">
+        <button role="tab" id="t-obras" aria-controls="p-obras" aria-selected="true">Trabajos realizados</button>
+        <button role="tab" id="t-seg" aria-controls="p-seg">Seguridad industrial</button>
+        <button role="tab" id="t-cli" aria-controls="p-cli">Clientes</button>
+      </div>
+      <div class="paneles">
+        <div class="panel obras" role="tabpanel" id="p-obras" aria-labelledby="t-obras">
+          <div class="lista" id="lista" role="group" aria-label="Elija una obra"></div>
+          <div class="galeria" id="galeria"></div>
+          <div class="ficha" aria-live="polite">
+            <div><h2 id="o-nombre"></h2><p id="o-estado" class="estado"></p></div>
+            <div><p id="o-alcance"></p><p id="o-otras" class="otras"></p></div>
+            <dl id="o-datos"></dl>
+          </div>
+        </div>
+        <div class="panel seg" role="tabpanel" id="p-seg" aria-labelledby="t-seg" hidden>
+          <div class="texto">
+            <h2>Seguridad y salud en obra</h2>
+            <p>Capacitamos a nuestro personal para prevenir riesgos durante la instalación.</p>
+            <ul>
+              <li>Seguridad y salud ocupacional (SSO)</li>
+              <li>Uso del equipo de protección personal (EPP)</li>
+              <li>Técnicas de trabajo</li>
+              <li>Botiquín de primeros auxilios</li>
+            </ul>
+          </div>
+          <img src="assets/capacitacion-sso.jpg" alt="Trabajadores de Tablatex en una charla sobre posturas, esfuerzo y descanso">
+          <img src="assets/botiquin.jpg" alt="Botiquín abierto con vendas, algodón y suministros de primeros auxilios">
+        </div>
+        <div class="panel cli" role="tabpanel" id="p-cli" aria-labelledby="t-cli" hidden>
+          <h2>Empresas con las que hemos trabajado</h2>
+          <ul id="clientes"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="vista contacto" id="v-contacto" aria-label="Contáctanos" tabindex="-1">
+    <div class="subs" role="tablist" aria-label="Contáctanos">
+      <button role="tab" id="t-datos" aria-controls="p-datos" aria-selected="true">Datos de contacto</button>
+      <button role="tab" id="t-coti" aria-controls="coti">Pedir cotización</button>
+    </div>
+    <div class="datos-c" id="p-datos">
+      <h2>Hablemos de&nbsp;su proyecto</h2>
+      <dl>
+        <div><dt>Cotizaciones, Marlon Lázaro</dt><dd><a href="tel:+50241516757">4151 6757</a><button type="button" data-copia="+502 4151 6757" aria-label="Copiar teléfono de cotizaciones">Copiar</button></dd></div>
+        <div><dt>Oficina</dt><dd><a href="tel:+50259791750">5979 1750</a><button type="button" data-copia="+502 5979 1750" aria-label="Copiar teléfono de oficina">Copiar</button></dd></div>
+        <div><dt>Correos</dt><dd class="correos"><a href="mailto:viniciolazaro@gmail.com">viniciolazaro@gmail.com</a><a href="mailto:viniciolazaro02@gmail.com">viniciolazaro02@gmail.com</a></dd></div>
+      </dl>
+    </div>
+    <form id="coti" novalidate>
+      <div class="cab">
+        <div><h2>Pida su cotización</h2><p>Mientras más datos nos dé, más completa será.</p></div>
+        <img src="assets/logo-tablatex.png" alt="Tablatex, S.A. Tablayesos y texturas. La solución de los acabados finales" width="120" height="120">
+      </div>
+      <fieldset><legend>¿Qué necesita?</legend>
+        <label class="chip"><input type="checkbox" name="servicio" value="Tablayeso"><span>Tablayeso</span></label>
+        <label class="chip"><input type="checkbox" name="servicio" value="Cielo falso"><span>Cielo falso</span></label>
+        <label class="chip"><input type="checkbox" name="servicio" value="Textura"><span>Textura</span></label>
+        <label class="chip"><input type="checkbox" name="servicio" value="Pintura"><span>Pintura</span></label>
+        <label class="chip"><input type="checkbox" name="servicio" value="Impermeabilizante"><span>Impermeabilizante</span></label>
+      </fieldset>
+      <label for="c-nombre">Nombre<input id="c-nombre" name="nombre" autocomplete="name" required></label>
+      <label for="c-empresa">Empresa<input id="c-empresa" name="empresa" autocomplete="organization"></label>
+      <label for="c-medio">Teléfono o correo<input id="c-medio" name="medio" required></label>
+      <label for="c-lugar">Ubicación de la obra<input id="c-lugar" name="lugar"></label>
+      <label for="c-area">Área aproximada (m²)<input id="c-area" name="area" inputmode="decimal"></label>
+      <label for="c-planos">¿Tiene planos?<select id="c-planos" name="planos"><option value="">Elija una opción</option><option>Sí, digitales</option><option>Sí, en físico</option><option>No</option></select></label>
+      <label class="todo" for="c-detalle">Detalles<textarea id="c-detalle" name="detalle" rows="2"></textarea></label>
+      <div class="envio"><button class="boton" type="submit">Preparar correo</button><button class="enlace" type="button" id="c-copiar">Copiar solicitud</button></div>
+      <p role="status" id="aviso"></p>
+    </form>
+  </section>
+</main>
+<script src="obras.js"></script>
+<script src="sitio.js"></script>
+</body>
+</html>
